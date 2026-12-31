@@ -3,7 +3,7 @@
 - **Sample:** [samples/alfxz.lua](file:///C:/Users/personal/tesdo/obf-benchmark/samples/alfxz.lua)
 - **Ukuran:** `119,896` bytes (`2` baris)
 - **Kompilasi Luau (`luau-compile --null`):** Pass (`exit 0`)
-- **Skor Akhir Antigravity:** **56 / 100 (Grade C)**
+- **Skor Akhir:** **56.0 / 100 (Grade C)**
 
 ## Arsitektur Proteksi
 1. **Layer 1 (`119,896` B) & Layer 2 (`92,738` B):**

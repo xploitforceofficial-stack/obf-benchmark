@@ -3,10 +3,10 @@
 - **Sample:** [samples/xfuscator.lua](file:///C:/Users/personal/tesdo/obf-benchmark/samples/xfuscator.lua)
 - **Ukuran:** `150,596` bytes (`2` baris)
 - **Kompilasi Luau (`luau-compile --null`):** Pass (`exit 0`)
-- **Skor Akhir Antigravity:** **89 / 100 (Grade A)**
+- **Skor Akhir:** **89.0 / 100 (Grade A)**
 
 ## Arsitektur Proteksi
-1. **Wrapper:** `return(select(1,function(xQ,IZ,IS,Ia,...)` — seluruh parameter dan variabel internal menggunakan identifier acak 2 karakter.
+1. **Wrapper:** `return(select(1,function(xQ,IZ,IS,Ia,...)` — seluruh parameter dan variabel internal menggunakan identifier acak 2 karakter, tanpa `getfenv`/`_G`/`('').char` di header maupun tail.
 2. **Pipeline:** Prometheus `Vmify` + `EncryptStrings` (`HoistVmStrings=true`) + `Hardened.lua`.
 3. **Payload Pipeline:** Hybrid 2-byte/3-byte LZSS -> Custom ChaCha20 -> Base86 (`sB`) -> Encrypt-then-MAC (`digest32`) -> 4-slice Data-in-Control-Flow.
 4. **CFF & State Coupling:** Satu state machine CFF (`while c2[11]~=0`) dengan binary-search tree dan fungsi transisi `tr()` yang mengikat state `c2[11]` dengan accumulator `c2[10]`.

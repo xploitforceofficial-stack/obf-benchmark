@@ -3,7 +3,7 @@
 - **Sample:** [samples/cephia_vm.lua](file:///C:/Users/personal/tesdo/obf-benchmark/samples/cephia_vm.lua)
 - **Ukuran:** `36,064` bytes (`750` baris)
 - **Kompilasi Luau (`luau-compile --null`):** Pass (`exit 0`)
-- **Skor Akhir Antigravity:** **64 / 100 (Grade C+)**
+- **Skor Akhir:** **64.0 / 100 (Grade C+)**
 
 ## Arsitektur Proteksi
 1. **Engine:** Custom ISA Bytecode VM (`CEPHIA VM Protect (ISA) v1.0`), berjalan tanpa `loadstring`.

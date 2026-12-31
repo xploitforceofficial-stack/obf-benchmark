@@ -1,6 +1,5 @@
 {
   "benchmark": "obf-benchmark",
-  "grader": "antigravity",
   "methodology": "umbra-static-and-decode",
   "weights": {
     "vm_bytecode": 0.25,
