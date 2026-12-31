@@ -1,0 +1,66 @@
+{
+  "benchmark": "obf-benchmark",
+  "grader": "antigravity",
+  "methodology": "umbra-static-and-decode",
+  "weights": {
+    "vm_bytecode": 0.25,
+    "control_flow": 0.20,
+    "string_const": 0.20,
+    "anti_tamper": 0.15,
+    "decode_resistance": 0.15,
+    "size_compat": 0.05
+  },
+  "results": [
+    {
+      "name": "Xfuscator",
+      "file": "samples/xfuscator.lua",
+      "bytes": 150596,
+      "lines": 2,
+      "luau_compile": true,
+      "overall": 89.0,
+      "grade": "A",
+      "scores": {
+        "vm_bytecode": 90,
+        "control_flow": 92,
+        "string_const": 90,
+        "anti_tamper": 94,
+        "decode_resistance": 92,
+        "size_compat": 76
+      }
+    },
+    {
+      "name": "Cephia VM (Cloudfuscator)",
+      "file": "samples/cephia_vm.lua",
+      "bytes": 36064,
+      "lines": 750,
+      "luau_compile": true,
+      "overall": 64.0,
+      "grade": "C+",
+      "scores": {
+        "vm_bytecode": 82,
+        "control_flow": 74,
+        "string_const": 42,
+        "anti_tamper": 68,
+        "decode_resistance": 38,
+        "size_compat": 92
+      }
+    },
+    {
+      "name": "Alfxz Obfuscator",
+      "file": "samples/alfxz.lua",
+      "bytes": 119896,
+      "lines": 2,
+      "luau_compile": true,
+      "overall": 56.0,
+      "grade": "C",
+      "scores": {
+        "vm_bytecode": 20,
+        "control_flow": 72,
+        "string_const": 64,
+        "anti_tamper": 68,
+        "decode_resistance": 45,
+        "size_compat": 68
+      }
+    }
+  ]
+}
